@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+jinja2
+clickhouse-connect
+python-multipart
+pandas
